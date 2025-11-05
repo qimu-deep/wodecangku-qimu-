@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: rgb(0, 0, 0);
+        }
+        .yijihezi{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 700px;
+            height: 200px;
+            margin: auto;
+        }
+        .yijiliebiao{
+            width: 100px;
+            height: 200px;
+        }
+        .yijiliebiao>li{
+            float: left;
+            background: #eee;
+            width: 90px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 2px 3px;
+            border-radius: 5px;
+        }
+        .erjihezi{
+            position: absolute;
+            left: 915px;
+            width: 150px;
+            height: 134px;
+            background: #eee;
+            border-radius: 10px;
+            display: none
+            /* display:none让盒子消失 */
+        }
+        .erjiliebiao{
+            padding: 0px;
+            width: 150px;
+        }
+        .erjiliebiao>li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 12px;
+        }
+        div{
+            background: #ffffff;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        /* 触发器：指令>触发对象{
+        要改变的属性} */
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+           <li>
+            <a href="#">视频/直播</a>
+            <div class="erjihezi ">
+               <ul class="erjiliebiao ">
+                <li>抖音</li>
+                <li>快手</li>
+                <li>爱奇艺</li>
+               </ul> 
+            </div>
+           </li> 
+           <li>
+            <a href="#">游戏</a>
+            <div class="erjihezi">
+                <ul class="erjiliebiao">
+                    <li>王者荣耀</li>
+                    <li>和平精英</li>
+                    <li>无畏契约</li>
+                </ul>
+            </div>
+           </li>
+           <li>
+            <a href="#">音乐音频</a>
+            <div class="erjihezi">
+                <ul class="erjiliebiao">
+                    <li>喜马拉雅</li>
+                    <li>网易云音乐</li>
+                    <li>QQ音乐</li>
+                </ul>
+            </div>
+           </li>
+        </ul>
+    </div>
+</body>
+</html>
